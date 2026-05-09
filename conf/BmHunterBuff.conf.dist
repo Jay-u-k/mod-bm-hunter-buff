@@ -1,0 +1,15 @@
+[worldserver]
+
+BmHunterBuff.Enable = 1
+
+# 100 = normal
+# 150 = +50% BM pet damage
+BmHunterBuff.PetDamagePercent = 150
+
+# 100 = normal
+# 115 = +15% BM Hunter damage
+BmHunterBuff.HunterDamagePercent = 115
+
+# 100 = normal
+# 110 = +10% healing received by BM pets
+BmHunterBuff.PetHealingReceivedPercent = 110
